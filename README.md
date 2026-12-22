@@ -457,6 +457,8 @@ security:
 
 The bundle provides `allowed_commands` as a whitelist — only commands in this list can be discovered and executed. But **route-level access control is your responsibility**.
 
+Built-in security (per-command roles, audit log, sensitive options, secrets out of argv) is planned: see [ROADMAP.md](ROADMAP.md).
+
 ---
 
 ## Configuration reference
